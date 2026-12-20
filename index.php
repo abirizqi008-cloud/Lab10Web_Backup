@@ -20,11 +20,13 @@ $module = $segments[0] ?? "artikel";
 $page = $segments[1] ?? "index";
 
 // Daftar halaman yang diizinkan
+
 $routes = [
     "artikel/index"    => __DIR__ . "/module/artikel/index.php",
     "artikel/tambah"   => __DIR__ . "/module/artikel/tambah.php",
     "artikel/ubah"     => __DIR__ . "/module/artikel/ubah.php",
     "artikel/hapus"    => __DIR__ . "/module/artikel/hapus.php",
+    "artikel/api-demo" => __DIR__ . "/module/artikel/api-demo.php",
 
     "auth/register"    => __DIR__ . "/module/auth/register.php",
     "auth/login"       => __DIR__ . "/module/auth/login.php",
