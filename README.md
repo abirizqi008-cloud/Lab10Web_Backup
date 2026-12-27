@@ -62,7 +62,11 @@ Selain file tersebut, terdapat file pendukung untuk halaman login, registrasi, d
 
 ## 6. Langkah Menjalankan Program
 1. Jalankan Apache dan MySQL melalui XAMPP.
+
 2. Simpan project di folder `D:\xampp\htdocs\lab10web_backup\`.
+=======
+2. Simpan project di folder `D:\xampp\htdocs\lab10web_backup`.
+
 3. Pastikan database dan tabel yang dibutuhkan sudah tersedia.
 4. Buka browser.
 5. Akses alamat `http://localhost/lab10web_backup/`.
@@ -185,3 +189,206 @@ Praktikum 12 berhasil menerapkan integrasi API dan web dinamis pada aplikasi mod
 **Kesimpulan Akhir**
 
 Pengembangan aplikasi `lab10web_backup` pada Praktikum 11 dan Praktikum 12 berhasil menambahkan fitur autentikasi, manajemen sesi, serta integrasi REST API. Aplikasi dapat mengelola artikel melalui PHP, MySQL, JSON, dan JavaScript Fetch API.
+
+=======
+
+Deskripsi Praktikum
+
+Praktikum 13 merupakan lanjutan dari Praktikum 12 yang membahas integrasi API dan web dinamis. Pada praktikum ini dilakukan pengujian aplikasi, debugging, evaluasi performa, serta pemeriksaan usability untuk mengetahui apakah aplikasi berjalan dengan baik, responsif, dan mudah digunakan.
+
+Tujuan Praktikum
+
+Menguji fungsi-fungsi yang terdapat pada aplikasi web.
+
+Memastikan API dapat mengambil, menambahkan, mengubah, dan menghapus data.
+
+Menguji validasi input dan penanganan kesalahan.
+
+Mengidentifikasi respons HTTP dari API.
+
+Mengukur performa aplikasi menggunakan Chrome DevTools.
+
+Mengevaluasi kemudahan penggunaan aplikasi (usability).
+
+Tools yang Digunakan
+
+Visual Studio Code
+
+XAMPP (Apache dan MySQL)
+
+Google Chrome
+
+Chrome Developer Tools (DevTools)
+
+PHP
+
+JavaScript Fetch API
+
+Database MySQL
+
+Langkah-Langkah dan Hasil Pengujian
+
+1. Pengujian Halaman Daftar Artikel (Usability)
+
+Memeriksa tampilan halaman daftar artikel, menu navigasi, pencarian artikel, serta tombol tambah, ubah, dan hapus.
+
+Hasil: Halaman daftar artikel dapat ditampilkan dan fitur navigasi dapat digunakan.
+
+2. Pengujian API GET (HTTP 200 OK)
+
+Melakukan pengujian metode GET untuk mengambil data artikel dari database melalui API.
+
+Hasil: API berhasil mengambil dan menampilkan data artikel dalam format JSON.
+
+3. Pengujian API POST dengan Data Kosong (HTTP 400 Bad Request)
+
+Mengirimkan data artikel tanpa mengisi judul dan isi artikel untuk menguji validasi input.
+
+Hasil: API menolak data kosong dan memberikan respons HTTP 400 Bad Request.
+
+4. Pengujian API POST Tanpa Login (HTTP 401 Unauthorized)
+
+Menguji akses penambahan artikel melalui API ketika pengguna belum login.
+
+Hasil: API menolak permintaan dan memberikan respons HTTP 401 Unauthorized.
+
+5. Pengujian API PUT (HTTP 200 OK)
+
+Melakukan pengujian metode PUT untuk mengubah data artikel yang sudah tersimpan.
+
+Hasil: Data artikel berhasil diperbarui dan API memberikan respons HTTP 200 OK.
+
+6. Pengujian API DELETE (HTTP 200 OK)
+
+Melakukan pengujian metode DELETE untuk menghapus data artikel berdasarkan ID.
+
+Hasil: Data artikel berhasil dihapus dan API memberikan respons HTTP 200 OK.
+
+7. Pengujian Evaluasi Performa Menggunakan Chrome DevTools
+
+Merekam aktivitas aplikasi melalui menu Performance pada Chrome DevTools untuk mengetahui aktivitas pemrosesan halaman.
+
+Hasil: Rekaman Performance berhasil dilakukan dan disimpan dalam bentuk file Performance Trace.
+
+8. Pengujian Summary Hasil Pengukuran Performa
+
+Memeriksa bagian Summary pada Chrome DevTools untuk melihat hasil pengukuran, seperti Scripting, System, Rendering, Painting, dan Total.
+
+Hasil: Ringkasan pengukuran performa berhasil ditampilkan. Hasil rekaman menunjukkan durasi sekitar 56,42 detik, dengan rincian yang terlihat pada Summary.
+
+Ringkasan Hasil Pengujian
+
+No.
+
+Nama Pengujian
+
+Hasil
+
+1
+
+Halaman Daftar Artikel (Usability)
+
+Berhasil
+
+2
+
+API GET
+
+HTTP 200 OK
+
+3
+
+API POST Data Kosong
+
+HTTP 400
+
+4
+
+API POST Tanpa Login
+
+HTTP 401
+
+5
+
+API PUT
+
+HTTP 200 OK
+
+6
+
+API DELETE
+
+HTTP 200 OK
+
+7
+
+Rekaman Performance
+
+Berhasil
+
+8
+
+Summary Performa
+
+Berhasil
+
+Kesimpulan
+
+Berdasarkan Praktikum 13, pengujian aplikasi dilakukan untuk memastikan fitur-fitur berjalan sesuai fungsinya. Pengujian API menunjukkan bahwa aplikasi dapat mengambil, menambahkan, mengubah, dan menghapus data serta menangani kesalahan input dan akses tanpa login.
+
+Evaluasi menggunakan Chrome DevTools juga berhasil menampilkan rekaman aktivitas aplikasi dan ringkasan pengukuran performa. Dengan demikian, pengujian dan evaluasi dapat membantu mengetahui kondisi aplikasi serta menjadi dasar untuk perbaikan dan pengembangan selanjutnya.
+
+Dokumentasi Praktikum 13
+
+Simpan screenshot hasil pengujian pada folder gambar, kemudian gunakan nama file berikut:
+
+gambar/
+├── praktikum13/
+│   ├── pengujian-usability.jpg
+│   ├── pengujian-api-get.jpg
+│   ├── pengujian-api-post-400.jpg
+│   ├── pengujian-api-post-401.jpg
+│   ├── pengujian-api-put.jpg
+│   ├── pengujian-api-delete.jpg
+│   ├── performance-recording.jpg
+│   └── performance-summary.jpg
+
+Contoh penyisipan gambar di README.md:
+
+#### 1. Pengujian Halaman Daftar Artikel (Usability)
+
+![Pengujian Usability](gambar/daftarartikel.jpg)
+
+#### 2. Pengujian API GET
+
+![Pengujian API GET](gambar/ujiPUT200.jpg)
+
+#### 3. Pengujian API POST Data Kosong (HTTP 400)
+
+![Pengujian API POST 400](gambar/ujiPOST400.jpg)
+
+#### 4. Pengujian API POST Tanpa Login (HTTP 401)
+
+![Pengujian API POST 401](gambar/ujiPOST401.jpg)
+
+#### 5. Pengujian API PUT sebelum Login
+
+![Pengujian API PUT](gambar/ujiPOST401.jpg)
+
+#### 6. Pengujian API DELETE sesudah login
+
+![Pengujian API DELETE](gambar/ujiDELETEAPI.jpg)
+
+#### 7. Hasil Rekaman Performance
+
+![Performance Recording](gambar/hasilrekamanperformance1.png)
+
+![Performance Recording](gambar/hasilrekamanperformance2.png)
+
+![Performance Recording](gambar/hasilrekamanperformance3.png)
+
+![Performance Recording](gambar/hasilrekamanperformance4.png)
+
+#### 8. Summary Hasil Pengukuran Performa
+
+![Performance Summary](gambar/hasilrekamanperformance(summary).jpg)
