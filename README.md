@@ -191,6 +191,10 @@ Praktikum 12 berhasil menerapkan integrasi API dan web dinamis pada aplikasi mod
 Pengembangan aplikasi `lab10web_backup` pada Praktikum 11 dan Praktikum 12 berhasil menambahkan fitur autentikasi, manajemen sesi, serta integrasi REST API. Aplikasi dapat mengelola artikel melalui PHP, MySQL, JSON, dan JavaScript Fetch API.
 
 =======
+<<<<<<< HEAD
+=======
+# Praktikum 13 - Testing, Debugging, Evaluasi Performa, dan Usability
+>>>>>>> 26c0b67 (Update README.md)
 
 Deskripsi Praktikum
 
